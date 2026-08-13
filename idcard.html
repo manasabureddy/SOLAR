@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>My Profile</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(to right,#4facfe,#00f2fe);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    min-height:100vh;
+    flex-wrap:wrap;
+    padding:20px;
+}
+
+.profile-card{
+    width:300px;
+    background:white;
+    border-radius:15px;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.profile-card:hover{
+    transform:scale(1.05);
+}
+
+.profile-card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:4px solid #4facfe;
+    object-fit:cover;
+}
+
+.profile-card h2{
+    margin-top:15px;
+    color:#333;
+}
+
+.profile-card h4{
+    color:gray;
+    margin:10px 0;
+}
+
+.profile-card p{
+    color:#555;
+    margin:8px 0;
+}
+
+.info{
+    text-align:left;
+    margin-top:15px;
+}
+
+button{
+    margin-top:15px;
+    padding:10px 20px;
+    background:#4facfe;
+    color:white;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0077cc;
+}
+</style>
+
+</head>
+<body>
+
+<div class="profile-card">
+    <img src="pic.png" alt="Profile Photo">
+    <h2>manasa bureddy</h2>
+    <h4>Data Science Student</h4>
+    
+    <div class="info">
+        <p><strong>USN:</strong> 23DS008</p>
+        <p><strong>Department:</strong> CSE (Data Science)</p>
+        <p><strong>Email:</strong> bureeddy@example.com</p>
+        <p><strong>Phone:</strong> +91 9876543210</p>
+    </div>
+    <button>Contact Me</button>
+</div>
+
+<div class="profile-card">
+    <img src="pic.png" alt="Profile Photo">
+    <h2 >manasa</h2>
+    <h4>Data Science Student</h4>
+    
+    <div class="info">
+        <p><strong>College:</strong> SSIT,tumkur</p>
+        <p><strong>Department:</strong> CSE (Data Science)</p>
+        <p><strong>Email:</strong> mannasa@email.com</p>
+        <p><strong>Phone:</strong> +91 9876543210</p>
+    </div>
+    <button>Contact Me</button>
+</div>
+
+<div class="profile-card">
+    <img src="pic.png" alt="Profile Photo">
+    <h2>MANASA</h2>
+    <h4>Data Science Student</h4>
+   
+    <div class="info">
+        <p><strong>College:</strong> Sri Siddhartha Institute of Technology</p>
+        <p><strong>Department:</strong> CSE (Data Science)</p>
+        <p><strong>Email:</strong>chinnu@email.com</p>
+        <p><strong>Phone:</strong> +91 9876543210</p>
+    </div>
+    <button>Contact Me</button>
+</div>
+
+</body>
+</html>
